@@ -12,6 +12,7 @@
 
 <p align="center">
   <a href="https://andrian219.github.io/PDFCrate/"><img src="https://img.shields.io/badge/Open_App-Live-1DB954?style=for-the-badge" alt="Open the app" height="40"></a>
+  <a href="https://trakteer.id/riel283"><img src="https://img.shields.io/badge/Support_on-Trakteer-BF1E2E?style=for-the-badge" alt="Support on Trakteer" height="40"></a>
 </p>
 
 Free PDF tools that run **entirely in your web browser**. Your files are never uploaded to a server — everything is processed on your own device.
