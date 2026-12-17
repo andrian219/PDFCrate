@@ -4,9 +4,9 @@
 
 Free PDF tools that run **entirely in your web browser**. Your files are never uploaded to a server — everything is processed on your own device.
 
-**Use it right away, no installation:** https://andrian219.github.io/PDFCrate/
+**Live address, no installation required:** https://andrian219.github.io/PDFCrate/
 
-**Interface language:** tap the **EN / ID** button in the top-right corner to switch between English and Indonesian. Your choice is remembered on your device.
+**Interface language:** select the **EN / ID** button in the top-right corner to switch between English and Indonesian. The selected language is stored on your device.
 
 ## Tools
 
@@ -17,10 +17,10 @@ Free PDF tools that run **entirely in your web browser**. Your files are never u
 5. **Organize PDF** — reorder, rotate, or delete pages.
 6. **Shrink Photos** — reduce photo file sizes, downloaded as a ZIP.
 
-## How to run it yourself
+## Running It Independently
 
-- **Easiest:** open the live site above and just use it.
-- **Offline copy:** download `index.html` from this repository and open it in any modern browser.
-- **Host it yourself:** upload `index.html` to any static hosting (GitHub Pages, Cloudflare Pages, Netlify, and so on).
+- **Simplest method:** open the live site at the address above and use it directly.
+- **Local copy:** download `index.html` from this repository and open it in any modern browser.
+- **Self-hosting:** upload `index.html` to any static hosting (GitHub Pages, Cloudflare Pages, Netlify, and so on).
 
-One note: the page loads its code libraries from a CDN, so it needs an internet connection when it opens. Your documents are still processed locally on your device and are never sent anywhere.
+Please note that the page loads its code libraries from a CDN, so an internet connection is required when the page is opened. Your documents are still processed locally on your device and are never sent anywhere.
