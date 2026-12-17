@@ -12,7 +12,6 @@
 
 <p align="center">
   <a href="https://andrian219.github.io/PDFCrate/"><img src="https://img.shields.io/badge/Buka_Aplikasi-Langsung-1DB954?style=for-the-badge" alt="Buka aplikasi" height="40"></a>
-  <a href="https://trakteer.id/riel283"><img src="https://img.shields.io/badge/Dukung_di-Trakteer-BF1E2E?style=for-the-badge" alt="Dukung di Trakteer" height="40"></a>
 </p>
 
 Kumpulan alat PDF gratis yang berjalan **sepenuhnya di browser**. Berkas Anda tidak pernah diunggah ke server — semua diproses di perangkat Anda sendiri.
@@ -41,3 +40,7 @@ Perlu dicatat bahwa halaman ini memuat pustaka kodenya dari CDN, sehingga koneks
 ## Lisensi
 
 Proyek ini dilisensikan di bawah Lisensi MIT. Lihat berkas [LICENSE](LICENSE) untuk keterangan lengkap.
+
+## Dukung
+
+<p align="center"><a href="https://trakteer.id/riel283"><img src="https://img.shields.io/badge/Dukung_di-Trakteer-BF1E2E?style=for-the-badge" alt="Dukung di Trakteer" height="40"></a></p>
