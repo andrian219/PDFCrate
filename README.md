@@ -2,6 +2,14 @@
 
 # PDFCrate
 
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/Lisensi-MIT-blue.svg" alt="Lisensi MIT"></a>
+</p>
+
+<p align="center">
+  <a href="https://andrian219.github.io/PDFCrate/"><img src="https://img.shields.io/badge/Buka_Aplikasi-Langsung-1DB954?style=for-the-badge" alt="Buka aplikasi" height="40"></a>
+</p>
+
 Kumpulan alat PDF gratis yang berjalan **sepenuhnya di browser**. Berkas Anda tidak pernah diunggah ke server — semua diproses di perangkat Anda sendiri.
 
 **Alamat penggunaan, tanpa pemasangan:** https://andrian219.github.io/PDFCrate/
@@ -24,3 +32,7 @@ Kumpulan alat PDF gratis yang berjalan **sepenuhnya di browser**. Berkas Anda ti
 - **Pasang di hosting sendiri:** unggah `index.html` ke hosting statis mana pun (GitHub Pages, Cloudflare Pages, Netlify, dan sebagainya).
 
 Perlu dicatat bahwa halaman ini memuat pustaka kodenya dari CDN, sehingga koneksi internet diperlukan saat halaman dibuka. Dokumen Anda tetap diproses secara lokal di perangkat Anda dan tidak dikirim ke mana pun.
+
+## Lisensi
+
+Proyek ini dilisensikan di bawah Lisensi MIT. Lihat berkas [LICENSE](LICENSE) untuk keterangan lengkap.
