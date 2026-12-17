@@ -1,5 +1,9 @@
 <p align="center"><a href="README.md">Bahasa Indonesia</a> | <a href="README.en.md">English</a></p>
 
+<p align="center">
+  <img src="docs/logo.png" alt="Logo PDFCrate" width="140">
+</p>
+
 # PDFCrate
 
 <p align="center">
