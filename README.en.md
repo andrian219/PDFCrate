@@ -2,6 +2,14 @@
 
 # PDFCrate
 
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License MIT"></a>
+</p>
+
+<p align="center">
+  <a href="https://andrian219.github.io/PDFCrate/"><img src="https://img.shields.io/badge/Open_App-Live-1DB954?style=for-the-badge" alt="Open the app" height="40"></a>
+</p>
+
 Free PDF tools that run **entirely in your web browser**. Your files are never uploaded to a server — everything is processed on your own device.
 
 **Live address, no installation required:** https://andrian219.github.io/PDFCrate/
@@ -24,3 +32,7 @@ Free PDF tools that run **entirely in your web browser**. Your files are never u
 - **Self-hosting:** upload `index.html` to any static hosting (GitHub Pages, Cloudflare Pages, Netlify, and so on).
 
 Please note that the page loads its code libraries from a CDN, so an internet connection is required when the page is opened. Your documents are still processed locally on your device and are never sent anywhere.
+
+## License
+
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
