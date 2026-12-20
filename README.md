@@ -1,3 +1,5 @@
+<p align="center"><a href="README.md">English</a> | <a href="README.id.md">Bahasa Indonesia</a></p>
+
 <p align="center"><a href="README.md">Bahasa Indonesia</a> | <a href="README.en.md">English</a></p>
 
 <p align="center">
@@ -7,40 +9,40 @@
 # PDFCrate
 
 <p align="center">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/Lisensi-MIT-blue.svg" alt="Lisensi MIT"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License MIT"></a>
 </p>
 
 <p align="center">
-  <a href="https://andrian219.github.io/PDFCrate/"><img src="https://img.shields.io/badge/Buka_Aplikasi-Langsung-1DB954?style=for-the-badge" alt="Buka aplikasi" height="40"></a>
+  <a href="https://andrian219.github.io/PDFCrate/"><img src="https://img.shields.io/badge/Open_App-Live-1DB954?style=for-the-badge" alt="Open the app" height="40"></a>
 </p>
 
-Kumpulan alat PDF gratis yang berjalan **sepenuhnya di browser**. Berkas Anda tidak pernah diunggah ke server — semua diproses di perangkat Anda sendiri.
+Free PDF tools that run **entirely in your web browser**. Your files are never uploaded to a server — everything is processed on your own device.
 
-**Alamat penggunaan, tanpa pemasangan:** https://andrian219.github.io/PDFCrate/
+**Live address, no installation required:** https://andrian219.github.io/PDFCrate/
 
-**Bahasa tampilan:** tekan tombol **EN / ID** di pojok kanan atas untuk berganti antara Bahasa Inggris dan Bahasa Indonesia. Pilihan tersebut tersimpan di perangkat Anda.
+**Interface language:** select the **EN / ID** button in the top-right corner to switch between English and Indonesian. The selected language is stored on your device.
 
-## Daftar Alat
+## Tools
 
-1. **Word jadi PDF** — mengubah dokumen .docx menjadi PDF.
-2. **Foto jadi PDF** — menjadikan satu atau banyak foto satu berkas PDF (kualitas dapat diatur).
-3. **Gabung PDF** — menggabungkan beberapa berkas PDF menjadi satu.
-4. **PDF jadi Foto** — menyimpan halaman PDF sebagai gambar.
-5. **Atur Halaman PDF** — mengurutkan ulang, memutar, atau menghapus halaman.
-6. **Kecilkan Foto** — mengecilkan ukuran berkas foto, diunduh sebagai ZIP.
+1. **Word to PDF** — convert a .docx document into a PDF.
+2. **Photos to PDF** — turn one or more photos into a single PDF (quality is adjustable).
+3. **Merge PDF** — combine several PDF files into one.
+4. **PDF to Photos** — save PDF pages as images.
+5. **Organize PDF** — reorder, rotate, or delete pages.
+6. **Shrink Photos** — reduce photo file sizes, downloaded as a ZIP.
 
-## Cara Menjalankan Secara Mandiri
+## Running It Independently
 
-- **Cara termudah:** buka situs pada alamat di atas dan gunakan secara langsung.
-- **Salinan di perangkat:** unduh berkas `index.html` dari repositori ini, lalu buka di browser apa pun.
-- **Pasang di hosting sendiri:** unggah `index.html` ke hosting statis mana pun (GitHub Pages, Cloudflare Pages, Netlify, dan sebagainya).
+- **Simplest method:** open the live site at the address above and use it directly.
+- **Local copy:** download `index.html` from this repository and open it in any modern browser.
+- **Self-hosting:** upload `index.html` to any static hosting (GitHub Pages, Cloudflare Pages, Netlify, and so on).
 
-Perlu dicatat bahwa halaman ini memuat pustaka kodenya dari CDN, sehingga koneksi internet diperlukan saat halaman dibuka. Dokumen Anda tetap diproses secara lokal di perangkat Anda dan tidak dikirim ke mana pun.
+Please note that the page loads its code libraries from a CDN, so an internet connection is required when the page is opened. Your documents are still processed locally on your device and are never sent anywhere.
 
-## Lisensi
+## License
 
-Proyek ini dilisensikan di bawah Lisensi MIT. Lihat berkas [LICENSE](LICENSE) untuk keterangan lengkap.
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
 
-## Dukung
+## Support
 
-<p align="center"><a href="https://trakteer.id/riel283"><img src="https://img.shields.io/badge/Dukung_di-Trakteer-BF1E2E?style=for-the-badge" alt="Dukung di Trakteer" height="40"></a></p>
+<p align="center"><a href="https://trakteer.id/riel283"><img src="https://img.shields.io/badge/Support_on-Trakteer-BF1E2E?style=for-the-badge" alt="Support on Trakteer" height="40"></a></p>
